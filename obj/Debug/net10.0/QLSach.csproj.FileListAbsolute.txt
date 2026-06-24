@@ -223,3 +223,4 @@ C:\Users\Admin\source\repos\StudentManagement\QLSach\obj\Debug\net10.0\refint\QL
 C:\Users\Admin\source\repos\StudentManagement\QLSach\obj\Debug\net10.0\QLSach.pdb
 C:\Users\Admin\source\repos\StudentManagement\QLSach\obj\Debug\net10.0\QLSach.genruntimeconfig.cache
 C:\Users\Admin\source\repos\StudentManagement\QLSach\obj\Debug\net10.0\ref\QLSach.dll
+C:\Users\Admin\source\repos\StudentManagement\QLSach\obj\Debug\net10.0\QLSach.sourcelink.json

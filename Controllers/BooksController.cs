@@ -134,13 +134,19 @@ namespace QLSach.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int? id)
         {
-            var book = await _context.Books.FindAsync(id);
+            var book = await _context.Books
+                .Include(b => b.BookAuthors)
+                .Include(b => b.BookCategories)
+                .FirstOrDefaultAsync(m => m.Id == id);
+
             if (book != null)
             {
+                book.BookAuthors.Clear();
+                book.BookCategories.Clear();
                 _context.Books.Remove(book);
+                await _context.SaveChangesAsync();
             }
 
-            await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
 

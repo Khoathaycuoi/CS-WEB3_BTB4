@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QLSach")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4027d6da3eee7f7f69d3e3afd96cbea4bc790fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("QLSach")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QLSach")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
